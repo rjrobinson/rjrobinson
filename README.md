@@ -1,10 +1,10 @@
 # RJ Robinson
 ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
 
-**Staff Software Engineer · B.S. Computer Science· M.S. AI Engineering · 14-Year Volunteer EMT**
+**Staff Software Engineer @ [Farther](https://farther.com) · B.S. Computer Science · M.S. AI Engineering · 14-Year Volunteer EMT**
 
-I'm a Staff Software Engineer focused on applied AI — building agentic systems, shipping ML to production, and figuring out what actually works beyond the hype. 
-I hold a B.S in Computer Science and an M.S. in Software Engineering (AI Engineering) from WGU.
+I'm a Staff Software Engineer at **[Farther](https://farther.com)**, focused on applied AI — building agentic systems, shipping ML to production, and figuring out what actually works beyond the hype.
+I hold a B.S. in Computer Science and an M.S. in Software Engineering (AI Engineering) from WGU.
 
 Before any of that, I spent 14 years as a volunteer EMT and served as **Chief of Operations** at North Brunswick First Aid & Rescue Squad. That background informs how I think about systems: failure modes matter, reliability isn't optional, and the cost of getting it wrong is real.
 
